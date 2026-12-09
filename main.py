@@ -19,14 +19,20 @@ import os
 PLAYBOOK = (
     "Make your first $1,000 in 7 days selling missed-call text-back to local shops. "
     "Day 1: pick one job for your AI agent - when a shop misses a call, it texts the caller back within a minute, asks what they need, and books them in. "
-    "Build it with a free AI agent and a free trial phone number. Startup cost: $0. "
+    "Build it with a free AI agent and a free trial number, and give the agent one script: greet, ask what they need, offer the next free slot. "
+    "Startup cost: $0. "
     "Day 2: walk into 10 local shops - salons, dentists, garages - and offer a 7-day free trial. Four will say yes. "
-    "Days 3-5: set each shop up in under an hour and let the agent answer every missed call. "
+    "Days 3-5: set each shop up in an hour and let the agent answer every missed call. "
     "Day 6: show each owner the calls and bookings recovered, about 15 per shop. "
-    "Day 7: charge $250 per shop for the month, paid on the spot by bank transfer or UPI. "
+    "Day 7: charge $250 per shop for the month, paid on the spot by bank transfer or UPI before you leave. "
     "Four shops x $250 = $1,000 in your account by day 7. "
     "No ads, no audience, no upfront cost - just four shops that were already losing calls."
 )
+
+# Revision (2026-12-09): Day 1 now names the one concrete setup step - give the
+# agent a single script (greet, ask what they need, offer the next free slot) -
+# and Day 7 now says payment happens before you leave, so the $1,000 lands the
+# same day. Core plan unchanged: missed-call text-back, 4 shops x $250.
 
 MAX_CHARS = 900
 
